@@ -1,2 +1,2 @@
-# Dynamic_Quantization_of_Binary_Neural_Network_for_Pixel_Parallel_Array
+# Dynamic Quantization of Binary Neural Network for Pixel Parallel Array
 Coming Soon
